@@ -21,9 +21,7 @@ turtle.left(90)
 turtle.penup()
 turtle.forward(50)
 turtle.pendown()
-
-turtle.done()
-
+turtle.right(90)
 
 #fa lombja
 turtle.fillcolor("green")
